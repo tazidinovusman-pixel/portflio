@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Это заменяет старый darkMode: 'class' для 4-й версии */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-zinc-50: #f9fafb;
+  --color-zinc-900: #18181b;
+}
+
+/* Плавный переход цветов */
+html, body {
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
